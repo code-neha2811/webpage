@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Cakes & Crumbs</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-wrapper">
+        <div class="hamburger"><span></span><span></span><span></span></div>
+
+        <div class="header-center">
+          <img src="./images/logo.png" class="logo" alt="Logo" />
+          <p>Made with love. Served with coffee</p>
+        </div>
+
+        <div class="header-right">
+          <div class="cart-container">
+            <span id="header-total">0</span> kr
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count">0</span>
+            <button id="header-checkout-btn" class="header-checkout-btn">
+              Checkout
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <nav class="nav-section" id="mobileMenu">
+        <ul>
+          <li><a href="#cakes">Cakes</a></li>
+          <li><a href="#doughnuts">Doughnuts</a></li>
+          <li><a href="#coffee">Coffee</a></li>
+          <li class="dropdown">
+            <a href="#" class="dropbtn">About</a>
+            <div class="dropdown-content">
+              <p>
+                Cakes & Crumbs is a boutique bakery café serving handmade cakes,
+                artisan doughnuts and freshly brewed coffee.
+              </p>
+            </div>
+          </li>
+          <li class="dropdown">
+            <a href="#" class="dropbtn">Party Orders</a>
+            <div class="dropdown-content">
+              <p>Our Custom Designs:</p>
+              <div class="gallery-grid">
+                <img src="./images/po1.jpg" alt="Party Cake 1" />
+                <img src="./images/po2.jpg" alt="Party Cake 2" />
+                <img src="./images/wc1.jpg" alt="Wedding Cake" />
+                <img src="./images/po4.jpg" alt="Event Setup" />
+              </div>
+            </div>
+          </li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="wrapper">
+      <section id="cakes">
+        <h2 class="section-title">Cakes</h2>
+        <div class="menu-grid">
+          <div class="menu-item">
+            <img src="./images/fruit cake.jpg" alt="Fruit cake" />
+            <p>Fruit cake</p>
+            <p class="price">350 kr</p>
+            <p class="stock">5 left</p>
+            <button class="add-btn">Add to cart</button>
+            <div class="item-counter">
+              <button class="minus">-</button><span class="qty">1</span
+              ><button class="plus">+</button>
+            </div>
+          </div>
+          <div class="menu-item">
+            <img src="./images/biscoff.jpg" alt="Biscoff Cake" />
+            <p>Biscoff Cake</p>
+            <p class="price">450 kr</p>
+            <p class="stock">1 left</p>
+            <button class="add-btn">Add to cart</button>
+            <div class="item-counter">
+              <button class="minus">-</button><span class="qty">1</span
+              ><button class="plus">+</button>
+            </div>
+          </div>
+          <div class="menu-item">
+            <img
+              src="./images/chocolate-dulce-de-leche-cake-thumb-1-600x600.jpg.webp"
+              alt="Chocolate"
+            />
+            <p>Chocolate Cake</p>
+            <p class="price">450 kr</p>
+            <p class="stock">5 left</p>
+            <button class="add-btn">Add to cart</button>
+            <div class="item-counter">
+              <button class="minus">-</button><span class="qty">1</span
+              ><button class="plus">+</button>
+            </div>
+          </div>
+          <div class="menu-item">
+            <img
+              src="./images/bakewell-cake-thumb-600x600.jpg.webp"
+              alt="Raspberry"
+            />
+            <p>Raspberry cake</p>
+            <p class="price">450 kr</p>
+            <p class="stock">5 left</p>
+            <button class="add-btn">Add to cart</button>
+            <div class="item-counter">
+              <button class="minus">-</button><span class="qty">1</span
+              ><button class="plus">+</button>
+            </div>
+          </div>
+          <div class="menu-item">
+            <img
+              src="./images/black-forest-cake-thumb-600x600.jpg.webp"
+              alt="Black Forest"
+            />
+            <p>Black Forest</p>
+            <p class="price">350 kr</p>
+            <p class="stock">5 left</p>
+            <button class="add-btn">Add to cart</button>
+            <div class="item-counter">
+              <button class="minus">-</button><span class="qty">1</span
+              ><button class="plus">+</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="doughnuts">
+        <h2 class="section-title">Doughnuts</h2>
+        <div class="menu-grid">
+          <div class="menu-item">
+            <img src="./images/eclair.webp" alt="eclair" />
+            <p>Eclair(6)</p>
+            <p class="price">350 kr</p>
+            <button class="out-stock" disabled>Out of stock</button>
+          </div>
+          <div class="menu-item">
+            <img src="./images/download (1).jpg" alt="Sugar Glazed" />
+            <p>Sugar Glazed</p>
+            <p class="price">80 kr</p>
+            <button class="add-btn">Add to cart</button>
+            <div class="item-counter">
+              <button class="minus">-</button><span class="qty">1</span
+              ><button class="plus">+</button>
+            </div>
+          </div>
+          <div class="menu-item">
+            <img src="./images/download (2).jpg" alt="Eclair Single" />
+            <p>Eclair</p>
+            <p class="price">60 kr</p>
+            <button class="add-btn">Add to cart</button>
+            <div class="item-counter">
+              <button class="minus">-</button><span class="qty">1</span
+              ><button class="plus">+</button>
+            </div>
+          </div>
+          <div class="menu-item">
+            <img src="./images/doughnut4.jpg" alt="Raspberry Crumbs" />
+            <p>Raspberry Crumbs</p>
+            <p class="price">90 kr</p>
+            <button class="add-btn">Add to cart</button>
+            <div class="item-counter">
+              <button class="minus">-</button><span class="qty">1</span
+              ><button class="plus">+</button>
+            </div>
+          </div>
+          <div class="menu-item">
+            <img src="./images/dougnuts.jpg" alt="Box" />
+            <p>Doughnut box</p>
+            <p class="price">650 kr</p>
+            <button class="add-btn">Add to cart</button>
+            <div class="item-counter">
+              <button class="minus">-</button><span class="qty">1</span
+              ><button class="plus">+</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="coffee">
+        <h2 class="section-title">Coffee</h2>
+        <div class="menu-grid">
+          <div class="menu-item">
+            <img src="./images/Americano.jpg" alt="Americano" />
+            <p>Americano</p>
+            <p class="price">45 kr</p>
+            <button class="add-btn">Add to cart</button>
+            <div class="item-counter">
+              <button class="minus">-</button><span class="qty">1</span
+              ><button class="plus">+</button>
+            </div>
+          </div>
+          <div class="menu-item">
+            <img src="./images/latte.jpg" alt="Latte" />
+            <p>Latte</p>
+            <p class="price">65 kr</p>
+            <button class="add-btn">Add to cart</button>
+            <div class="item-counter">
+              <button class="minus">-</button><span class="qty">1</span
+              ><button class="plus">+</button>
+            </div>
+          </div>
+          <div class="menu-item">
+            <img src="./images/cappuccino.jpg" alt="Cappuccino" />
+            <p>Cappuccino</p>
+            <p class="price">90 kr</p>
+            <button class="add-btn">Add to cart</button>
+            <div class="item-counter">
+              <button class="minus">-</button><span class="qty">1</span
+              ><button class="plus">+</button>
+            </div>
+          </div>
+          <div class="menu-item">
+            <img src="./images/frappuccino.jpg" alt="Frappuccino" />
+            <p>Frappuccino</p>
+            <p class="price">105 kr</p>
+            <button class="add-btn">Add to cart</button>
+            <div class="item-counter">
+              <button class="minus">-</button><span class="qty">1</span
+              ><button class="plus">+</button>
+            </div>
+          </div>
+          <div class="menu-item">
+            <img src="./images/mocha.jpg" alt="Mocha" />
+            <p>Mocha</p>
+            <p class="price">115 kr</p>
+            <button class="add-btn">Add to cart</button>
+            <div class="item-counter">
+              <button class="minus">-</button><span class="qty">1</span
+              ><button class="plus">+</button>
+            </div>
+          </div>
+          <div class="menu-item">
+            <img src="./images/Affogato.jpg" alt="Affogato" />
+            <p>Affogato</p>
+            <p class="price">125 kr</p>
+            <button class="add-btn">Add to cart</button>
+            <div class="item-counter">
+              <button class="minus">-</button><span class="qty">1</span
+              ><button class="plus">+</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <section id="contact" class="contact-section">
+      <h2>Contact</h2>
+      <p>📍 Stockholm, Sweden</p>
+      <p>⏰ Mon–Fri: 9–18 | Sat: 10–16 | Sun: Closed</p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
